@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0f4c45" />
+  <title>Offline · DhillonDairy</title>
+  <link rel="icon" href="/favicon.ico" />
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0f4c45;color:#14201d;font-family:system-ui,-apple-system,"Segoe UI","Noto Sans Devanagari",sans-serif;padding:20px}
+    main{background:#faf8f1;border-radius:16px;padding:28px 24px;max-width:380px;width:100%;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+    img{width:64px;height:64px;border-radius:16px}
+    h1{font-size:1.25rem;margin:16px 0 8px}
+    p{margin:0 0 18px;color:#5f6e69;line-height:1.5;font-size:.95rem}
+    button{font:inherit;font-weight:600;background:#0f4c45;color:#fbf6e6;border:0;border-radius:10px;padding:12px 22px;min-height:44px;cursor:pointer}
+  </style>
+</head>
+<body>
+  <main>
+    <img src="/icons/icon-192.png" alt="DD" />
+    <h1 id="t">You are offline</h1>
+    <p id="b">DhillonDairy needs a connection to save your records. Reconnect to continue — nothing will be saved until the server confirms it.</p>
+    <button id="r" type="button">Try again</button>
+  </main>
+  <script>
+    var hi = /(?:^|;\s*)NEXT_LOCALE=hi/.test(document.cookie);
+    if (hi) {
+      document.documentElement.lang = "hi";
+      document.getElementById("t").textContent = "आप ऑफ़लाइन हैं";
+      document.getElementById("b").textContent = "रिकॉर्ड सहेजने के लिए DhillonDairy को इंटरनेट चाहिए। जारी रखने के लिए इंटरनेट जोड़ें — सर्वर की पुष्टि के बिना कुछ भी सहेजा नहीं जाएगा।";
+      document.getElementById("r").textContent = "फिर कोशिश करें";
+    }
+    document.getElementById("r").addEventListener("click", function () { location.href = "/dashboard"; });
+    window.addEventListener("online", function () { location.href = "/dashboard"; });
+  </script>
+</body>
+</html>

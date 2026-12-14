@@ -1,0 +1,158 @@
+{
+  "app": { "name": "DhillonDairy", "tagline": "Fresh milk, honest accounts" },
+  "nav": {
+    "dashboard": "Dashboard", "customers": "Customers", "deliveries": "Deliveries", "billing": "Billing",
+    "payments": "Payments", "expenses": "Expenses", "reports": "Reports", "settings": "Settings",
+    "more": "More", "logout": "Sign out", "menu": "Menu"
+  },
+  "common": {
+    "save": "Save", "saving": "Saving…", "cancel": "Cancel", "add": "Add", "edit": "Edit", "delete": "Delete",
+    "void": "Void", "confirm": "Confirm", "search": "Search", "loading": "Loading…", "back": "Back",
+    "actions": "Actions", "active": "Active", "inactive": "Inactive", "all": "All", "today": "Today",
+    "total": "Total", "notes": "Notes", "date": "Date", "month": "Month", "status": "Status",
+    "amount": "Amount", "quantity": "Quantity", "rate": "Rate", "litres": "L", "none": "None",
+    "close": "Close", "apply": "Apply", "previous": "Previous", "next": "Next", "download": "Download",
+    "retry": "Try again", "noResults": "No results found", "optional": "optional", "name": "Name",
+    "phone": "Phone", "address": "Address", "customer": "Customer", "session": "Session",
+    "morning": "Morning", "evening": "Evening", "cow": "Cow", "buffalo": "Buffalo", "milkType": "Milk type",
+    "cowMilk": "Cow Milk", "buffaloMilk": "Buffalo Milk", "perLitre": "/L", "reason": "Reason",
+    "from": "From", "to": "To", "view": "View", "yes": "Yes", "no": "No", "details": "Details",
+    "created": "Created", "method": "Method", "balance": "Balance", "paid": "Paid", "subtotal": "Subtotal",
+    "voided": "Voided", "required": "Required", "selectPlaceholder": "Select…", "reset": "Reset"
+  },
+  "validation": {
+    "required": "This field is required", "email": "Enter a valid email address",
+    "invalidNumber": "Enter a valid number", "tooLarge": "Value is too large", "tooLong": "Text is too long",
+    "invalidPhone": "Enter a valid phone number", "invalidDate": "Enter a valid date",
+    "invalidMonth": "Enter a valid month", "positive": "Must be greater than zero",
+    "nothingToSave": "Nothing to save", "passwordShort": "Password must be at least 10 characters"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.", "unauthorized": "Your session has expired. Please sign in again.",
+    "tooManyAttempts": "Too many failed attempts. Please wait 15 minutes and try again.",
+    "invalidCredentials": "Incorrect email or password.", "customerNotFound": "Customer not found.",
+    "priceMissing": "No milk price is configured. Set the default price in Settings first.",
+    "duplicateEntries": "Duplicate customer rows in the request.",
+    "deliveryLocked": "This month is already invoiced and issued for a customer, so its deliveries can no longer be changed. Void the invoice to correct them.",
+    "invalidQuantity": "Quantity must be between 0 and 1000 litres.", "quantityRequired": "Enter a quantity for delivered milk, or mark it as skipped.",
+    "invoiceExists": "An issued invoice already exists for this customer and month.",
+    "noDeliveries": "There are no delivered milk records to bill for this month.", "invoiceNotFound": "Invoice not found.",
+    "invoiceImmutable": "Issued invoices cannot be changed. Void it and create a new one instead.",
+    "invoiceNotDraft": "Only draft invoices can be issued.", "alreadyVoid": "This record is already void.",
+    "reasonRequired": "A reason is required.", "amountNonZero": "Amount cannot be zero.",
+    "amountPositive": "Amount must be greater than zero.", "invoiceTotalNegative": "An adjustment cannot make the invoice total negative.",
+    "settingsMissing": "Dairy settings are missing. Please contact support.", "paymentNotFound": "Payment not found.",
+    "expenseNotFound": "Expense not found.", "offline": "You are offline. Reconnect and try again — nothing was saved."
+  },
+  "auth": {
+    "title": "Welcome back", "subtitle": "Sign in to manage your dairy", "email": "Email", "password": "Password",
+    "signIn": "Sign in", "signingIn": "Signing in…"
+  },
+  "dashboard": {
+    "title": "Dashboard", "activeCustomers": "Active customers", "todayCow": "Cow milk today",
+    "todayBuffalo": "Buffalo milk today", "todayTotal": "Total milk today", "invoicedRevenue": "Invoiced this month",
+    "collected": "Collected this month", "outstanding": "Total outstanding", "expenses": "Expenses this month",
+    "surplus": "Estimated surplus", "morningDelivery": "Today's morning delivery", "eveningDelivery": "Today's evening delivery",
+    "delivered": "Delivered", "skipped": "Skipped", "recentPayments": "Recent payments", "recentExpenses": "Recent expenses",
+    "outstandingCustomers": "Customers with balance due", "trends": "Milk delivered (last 6 months)",
+    "revenueExpense": "Collected vs expenses (last 6 months)", "noPayments": "No payments yet", "noExpenses": "No expenses yet",
+    "noOutstanding": "No outstanding balances", "setPrices": "Set your default milk prices to start recording deliveries.",
+    "goToSettings": "Open settings", "invoicedHint": "Billed on issued invoices — not cash received",
+    "collectedHint": "Cash, UPI and bank payments received", "surplusHint": "Collected − expenses", "recordDeliveries": "Record deliveries",
+    "enterDelivery": "Enter delivery"
+  },
+  "customers": {
+    "title": "Customers", "add": "Add customer", "edit": "Edit customer", "searchPlaceholder": "Search by name or phone",
+    "empty": "No customers yet", "emptyHint": "Add your first household customer to begin.", "profile": "Customer profile",
+    "info": "Customer information", "notes": "Notes", "deactivate": "Deactivate", "activate": "Activate",
+    "deactivateTitle": "Deactivate this customer?",
+    "deactivateBody": "They will no longer appear in daily deliveries. All history, invoices and payments are kept and you can reactivate them any time.",
+    "prices": "Milk prices", "defaultPrice": "Default Price", "customPrice": "Custom Customer Price",
+    "setCustomPrice": "Set custom price", "removeCustomPrice": "Use default", "removeConfirmTitle": "Return to the default price?",
+    "removeConfirmBody": "From the chosen date, this customer will pay the global default price. Past deliveries and invoices keep their original rates.",
+    "effectiveFrom": "Effective from", "pricesHint": "A custom price is never changed by global price updates.",
+    "schedule": "Regular schedule", "scheduleHint": "Default quantities only — you can change the actual quantity on any delivery.",
+    "deliveryHistory": "Delivery history", "invoices": "Invoices", "payments": "Payments", "outstanding": "Outstanding",
+    "advanceCredit": "Advance credit", "invoiced": "Invoiced", "paid": "Paid", "saved": "Customer saved",
+    "statusActive": "Active", "statusInactive": "Inactive", "noDeliveries": "No deliveries this month", "noInvoices": "No invoices yet",
+    "noPayments": "No payments yet", "recordPayment": "Record payment", "priceNotSet": "Not set", "priceSaved": "Price updated",
+    "scheduleSaved": "Schedule saved", "statusChanged": "Customer updated", "price": "Price per litre", "skippedLabel": "Skipped",
+    "total": "Total"
+  },
+  "deliveries": {
+    "title": "Daily deliveries", "date": "Date", "session": "Session", "fillSchedule": "Fill from schedules",
+    "saveAll": "Save deliveries", "saved": "{count, plural, one {# delivery saved} other {# deliveries saved}}",
+    "missingPrice": "No price set", "locked": "Invoiced", "pending": "Not recorded", "delivered": "Delivered", "skipped": "Skipped",
+    "cow": "Cow (L)", "buffalo": "Buffalo (L)", "notesPlaceholder": "Note (optional)", "summary": "Day summary",
+    "unsaved": "Unsaved changes", "noCustomers": "No active customers. Add customers first.", "amount": "Amount",
+    "markAllDelivered": "Mark all delivered", "deliveredCount": "Delivered", "skippedCount": "Skipped", "pendingCount": "Not recorded",
+    "totalMilk": "Total milk", "sessionTotal": "Session total", "nothingChanged": "Nothing to save yet — set a status for at least one customer.",
+    "offlineSave": "You are offline. Your entries are kept on screen — reconnect and press Save.", "lockedHint": "Month already invoiced",
+    "removeNote": "Add note"
+  },
+  "billing": {
+    "title": "Billing", "month": "Billing month", "preview": "Billing preview", "previewHint": "Based on delivered milk only. Skipped deliveries are excluded.",
+    "generateAll": "Create drafts for all", "generate": "Create draft", "issue": "Issue invoice", "issueTitle": "Issue this invoice?",
+    "issueBody": "Once issued, the invoice is locked. Deliveries for this month can no longer be edited unless you void the invoice.",
+    "void": "Void invoice", "voidTitle": "Void this invoice?", "voidBody": "The invoice stays on record as void. Payments applied to it return to the customer's advance credit.",
+    "draft": "Draft", "issued": "Issued", "voidStatus": "Void", "invoiceNumber": "Invoice no.", "period": "Billing period",
+    "subtotal": "Subtotal", "adjustments": "Adjustments", "addAdjustment": "Add adjustment", "adjustmentAmount": "Amount (negative = discount)",
+    "adjustmentReason": "Reason", "total": "Total", "paid": "Payments received", "balance": "Balance due", "downloadPdf": "Download PDF",
+    "noInvoices": "No invoices for this month", "created": "{created, plural, one {# draft invoice ready} other {# draft invoices ready}}",
+    "viewInvoice": "View invoice", "noBillable": "No delivered milk this month", "draftNote": "Draft invoices refresh automatically from deliveries until issued.",
+    "issuedNote": "This invoice is issued and cannot be changed.", "description": "Description", "customer": "Customer", "status": "Status",
+    "existingDraft": "Draft exists", "alreadyIssued": "Already issued", "refresh": "Refresh draft", "adjustmentAdded": "Adjustment added",
+    "issuedDone": "Invoice issued", "voidedDone": "Invoice voided", "invoiceDate": "Invoice date", "voidReason": "Reason for voiding",
+    "removeAdjustment": "Remove adjustment", "lines": "Charges", "monthInvoices": "Invoices", "unbilled": "Not yet billed"
+  },
+  "payments": {
+    "title": "Payments", "record": "Record payment", "customer": "Customer", "amount": "Amount received", "method": "Payment method",
+    "cash": "Cash", "upi": "UPI", "bank": "Bank", "paidOn": "Payment date", "notes": "Notes", "applyTo": "Apply to",
+    "applyOldest": "Oldest unpaid invoices first", "history": "Payment history", "unallocated": "Advance credit",
+    "voidPayment": "Void payment", "voidTitle": "Void this payment?", "voidBody": "The payment stays on record as void and no longer counts towards any invoice.",
+    "empty": "No payments recorded", "recorded": "Payment recorded", "advanceKept": "{amount} kept as advance credit",
+    "allocationHint": "Money is applied to this customer's oldest unpaid invoices. Any extra stays as advance credit.",
+    "selectCustomer": "Select customer", "currentBalance": "Outstanding", "voidedDone": "Payment voided", "voidReason": "Reason for voiding"
+  },
+  "expenses": {
+    "title": "Expenses", "add": "Add expense", "edit": "Edit expense", "expenseTitle": "Description", "category": "Category",
+    "date": "Expense date", "categories": {
+      "transportation": "Transportation", "animal_feed": "Animal feed", "equipment": "Equipment",
+      "maintenance": "Maintenance", "electricity": "Electricity", "other": "Other"
+    },
+    "monthlySummary": "Monthly summary", "empty": "No expenses found", "void": "Void expense", "voidTitle": "Void this expense?",
+    "voidBody": "It stays in history as void and is excluded from totals.", "saved": "Expense saved", "voidedDone": "Expense voided",
+    "addedOn": "Added", "voidReason": "Reason for voiding", "filterCategory": "Category", "allCategories": "All categories", "total": "Total expenses"
+  },
+  "reports": {
+    "title": "Reports", "daily": "Daily delivery", "customerWise": "Customer-wise", "sales": "Milk sales", "invoiced": "Invoiced revenue",
+    "collection": "Payment collection", "outstanding": "Outstanding balances", "expenses": "Expenses", "surplus": "Operating surplus",
+    "cowSales": "Cow milk sales", "buffaloSales": "Buffalo milk sales", "litres": "Litres", "value": "Value (at applied rates)",
+    "invoicedNote": "Invoiced revenue is the amount billed on issued invoices. It is not cash received.",
+    "collectedNote": "Collected revenue is cash, UPI and bank money actually received in the month.",
+    "surplusFormula": "Estimated surplus = collected revenue − recorded expenses", "collected": "Collected revenue",
+    "totalExpenses": "Recorded expenses", "invoice": "Invoice", "count": "Payments", "empty": "No data for this month",
+    "dailyChart": "Milk delivered per day", "salesTotal": "Total sales value", "totalOutstanding": "Total outstanding", "totalMilk": "Total milk"
+  },
+  "settings": {
+    "title": "Settings", "profile": "Dairy profile", "dairyName": "Dairy name", "ownerName": "Owner name", "phone": "Contact phone",
+    "address": "Address", "prices": "Default milk prices", "pricesHint": "Applied to every customer without a custom price. Changing a price affects new deliveries from the effective date only — past deliveries and invoices never change.",
+    "effectiveFrom": "Effective from", "cowPrice": "Cow milk (₹/L)", "buffaloPrice": "Buffalo milk (₹/L)", "language": "Language",
+    "languageHint": "Changes the app language. Your business data is never affected.", "english": "English", "hindi": "हिन्दी (Hindi)",
+    "security": "Security", "currentPassword": "Current password", "newPassword": "New password (min. 10 characters)",
+    "changePassword": "Change password", "saved": "Settings saved", "passwordChanged": "Password changed", "pricesSaved": "Prices saved",
+    "priceHistory": "Price history", "noPrices": "Not configured yet"
+  },
+  "pwa": {
+    "offlineTitle": "You are offline", "offlineBody": "DhillonDairy needs a connection to save your records. Reconnect to continue — nothing will be saved until the server confirms it.",
+    "retry": "Try again", "offlineBanner": "Offline — changes cannot be saved", "updateAvailable": "A new version is available",
+    "reload": "Update now", "install": "Install app"
+  },
+  "pdf": {
+    "invoice": "INVOICE", "billTo": "Bill to", "period": "Billing period", "invoiceDate": "Invoice date", "invoiceNo": "Invoice no.",
+    "description": "Description", "quantity": "Quantity", "rate": "Rate", "amount": "Amount", "subtotal": "Subtotal",
+    "adjustments": "Adjustments", "total": "Invoice total", "paid": "Payments received", "balance": "Balance due",
+    "thanks": "Thank you for your business.", "cowMilk": "Cow Milk", "buffaloMilk": "Buffalo Milk", "phone": "Phone",
+    "draftWatermark": "DRAFT", "voidWatermark": "VOID", "status": "Status"
+  }
+}
